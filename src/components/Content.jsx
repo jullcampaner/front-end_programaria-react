@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import listaImg from '../assets/lista.svg'
+import listaImg from '../assets/mulher.svg'
 import { Header } from './Header.jsx'
 import { Footer } from './Footer.jsx'
 
@@ -67,8 +67,8 @@ export function Content() {
   return (
     <>
       <Header
-        title='Mulheres em Tech Brasil'
-        subtitle='Conheça personalidades femininas que estão transformando a tecnologia no Brasil'
+        title='Mulheres em Tech'
+        subtitle='Conheça personalidades femininas que estão transformando a tecnologia no Brasil!'
         image={listaImg}
       />
       <div className={styles.projectsContainer}>
@@ -94,7 +94,7 @@ export function Content() {
         </div>
       </div>
       <div >
-        <h2 className={styles.projectsTitle}>Cadastre uma rainha tech:</h2>
+        <h2 className={styles.projectsTitle}>Cadastre uma mulher que muda a tecnologia:</h2>
         <form  className={styles.form} onSubmit={handleCreateMessage}>
           <input 
             onChange={handleInputValueNome} 
@@ -120,7 +120,7 @@ export function Content() {
             value={citacao}
             className={styles.formTextArea}
           />
-          <button className={styles.formButton} type="submit">Enviar mensagem</button>
+          <button className={styles.formButton} type="submit">Enviar nova mulher</button>
           {success && <p>Cadastro realizado com sucesso.</p>}
         </form>
       </div>
