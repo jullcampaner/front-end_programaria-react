@@ -8,7 +8,7 @@
 .projectsTitle {
   padding-top: 4rem;
   font-size: 2rem;
-  color: #76a18d;
+  color: #d07170;
   text-align:center
 }
 
@@ -155,7 +155,7 @@
 
 
 .formButton {
-  background-color: #4CAF50;
+  background-color: #d07170;
   border: none;
   color: white;
   padding: 12px 32px;
@@ -170,5 +170,5 @@
 }
 
 .formButton:hover {
-  background-color: #4CA;
+  background-color: #f3a39f;
 }
