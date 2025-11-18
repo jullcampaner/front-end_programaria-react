@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import listaImg from '../assets/mulher.svg'
+import listaImg from '../assets/lista.svg'
 import { Header } from './Header.jsx'
 import { Footer } from './Footer.jsx'
 
